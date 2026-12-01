@@ -1,2 +1,2 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","17797","Memilih Indonesia dari dropdown autocomplete","Surefire suite","2026-11-30","passed","2026-11-30","com.example.AppTest","Surefire test","com.example.AppTest","testSelectCountry"
+"","41771","Memilih Indonesia dari dropdown autocomplete","Surefire suite","2026-12-01","passed","2026-12-01","com.example.AppTest","Surefire test","com.example.AppTest","testSelectCountry"
