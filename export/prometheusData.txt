@@ -3,11 +3,11 @@ launch_status_broken 0
 launch_status_passed 1
 launch_status_skipped 0
 launch_status_unknown 0
-launch_time_duration 22147
-launch_time_min_duration 22147
-launch_time_max_duration 22147
-launch_time_sum_duration 22147
-launch_time_start 1796381649245
-launch_time_stop 1796381671392
+launch_time_duration 11290
+launch_time_min_duration 11290
+launch_time_max_duration 11290
+launch_time_sum_duration 11290
+launch_time_start 1796440593978
+launch_time_stop 1796440605268
 launch_retries_retries 0
 launch_retries_run 1
